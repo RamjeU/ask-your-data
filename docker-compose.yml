@@ -1,0 +1,17 @@
+version: '3.8'
+services:
+  db:
+    # We use the 'pgvector' image, not standard postgres
+    image: pgvector/pgvector:pg16
+    container_name: rag_vector_db
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: password123
+      POSTGRES_DB: knowledge_base
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg_vector_data:/var/lib/postgresql/data
+
+volumes:
+  pg_vector_data:

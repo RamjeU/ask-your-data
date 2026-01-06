@@ -1,0 +1,16 @@
+# Security (NEVER commit this)
+.env
+
+# Python junk
+__pycache__/
+*.py[cod]
+venv/
+
+# Docker Volumes (Database data)
+pg_vector_data/
+
+# Temporary Uploads
+temp_*
+
+# System junk
+.DS_Store
